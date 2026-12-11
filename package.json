@@ -25,7 +25,7 @@
     "homepage": "https://github.com/samnoh/ts-csv#readme",
     "devDependencies": {
         "@types/node": "^12.6.9",
-        "tsc-watch": "^2.2.1",
+        "tsc-watch": "^7.2.1",
         "typescript": "^3.5.3"
     }
 }
